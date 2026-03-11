@@ -1,0 +1,5 @@
+{
+  "name": "PDF to JSON Extractor",
+  "description": "Extract structured data from PDF files and convert them to JSON using Gemini AI.",
+  "requestFramePermissions": []
+}
